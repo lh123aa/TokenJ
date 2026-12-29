@@ -25,7 +25,7 @@
 
 [![Rust](https://img.shields.io/badge/Rust-1.85%2B-dea584?logo=rust&logoColor=white)](https://www.rust-lang.org)
 [![Version](https://img.shields.io/badge/version-0.2.0-blue)](Cargo.toml)
-[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-green)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-70%20passed-brightgreen)](https://github.com)
 [![Build](https://img.shields.io/badge/build-release%20%7C%2010MB-orange)]()
 
@@ -436,7 +436,7 @@ python scripts/verify.py
 
 ## 📄 License
 
-MIT © 2026 TokenJ
+PolyForm Noncommercial 1.0.0 © 2026 TokenJ
 
 ---
 
